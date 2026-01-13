@@ -1,1 +1,1 @@
-./project1.py $1
+./divideconquer.py $1
